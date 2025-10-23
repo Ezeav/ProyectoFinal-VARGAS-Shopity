@@ -1,12 +1,47 @@
-# React + Vite
+ShopiTy es una Single Page Application (SPA) desarrollada en React que simula una tienda online.
+Permite navegar entre categorías, ver el detalle de productos, agregarlos al carrito y finalizar la compra con un formulario de checkout.
+La información se obtiene y guarda en Firebase Firestore.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🚀 Tecnologías utilizadas
 
-Currently, two official plugins are available:
+React.js
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+React Router DOM
 
-## Expanding the ESLint configuration
+Context API
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Firebase / Firestore
+
+CSS
+
+🧠 Funcionalidades principales
+
+Listado dinámico de productos desde Firebase
+
+Filtrado por categorías
+
+Detalle individual de cada producto
+
+Carrito de compras global (Context API)
+
+Generación de órdenes de compra con ID único
+
+Renderizado condicional y formularios controlados
+
+⚙️ Cómo ejecutar el proyecto
+
+Cloná el repositorio o descargá el proyecto.
+
+Abrí una terminal en la carpeta raíz.
+
+Instalá las dependencias con:
+npm install
+
+Iniciá la aplicación con:
+npm start
+
+La app se abrirá en tu navegador en http://localhost:3000/
+
+👨‍💻 Autor
+
+Ezequiel Vargas — Proyecto final del curso de React, Coderhouse 2025.

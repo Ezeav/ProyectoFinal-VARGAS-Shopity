@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import CartWidget from "./CartWidget";
 
 export default function NavBar() {
@@ -6,15 +7,13 @@ export default function NavBar() {
       <nav>
         <ul>
           <h1>ShopiTy</h1>
-          <li>
-            <a href="">Remeras</a>
-          </li>
-          <li>
-            <a href="">Bermudas</a>
-          </li>
-          <li>
+          <Link to="/">Home</Link>
+          <Link to="/Categoria/Accesorios">Electrónica</Link>
+          <Link to="/Categoria/Electrodomésticos">Electrodomésticos</Link>
+          <Link to="/Categoria/Electrónica">Electrónica</Link>
+          <Link to="/Carrito">
             <CartWidget />
-          </li>
+          </Link>
         </ul>
       </nav>
     </div>
